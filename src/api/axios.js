@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:5000/apihttps://mern-subscription-backend-t72f.onrender.com/api"
+  baseURL: "https://mern-subscription-backend-t72f.onrender.com/api"
 });
 
 api.interceptors.request.use((req) => {
